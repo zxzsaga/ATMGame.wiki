@@ -1,1 +1,29 @@
-Welcome to the ATMGame wiki!
+Welcome to the ATM wiki!
+
+![](http://imgout.ph.126.net/51498222/Awesome+Trouble+Makers21.jpg)
+
+## 简介
+ATMGame 是由原 ATM 班中原4人，加上3个新党徒，组成的邪恶魔人组织。其成员有：
+- 高玩
+- ZXZ
+- RCX
+- Ribbit
+- 黎波
+- ONP
+- LRC
+
+排名要分先后，按宿舍及床号排。
+
+## 口头禅
+组织的常用口头禅有：
+- 。。。（。。。。。。, ……, ······）
+- 蛤？
+- 毛
+- 凶（xiong, shiong）
+- 我这么正直
+
+## 梗
+待续……
+
+## 细分组织
+三人成虎：主播甲、乙、丙组成的蛋疼小游戏直播组织。现已散落世界各地，名存实亡。
