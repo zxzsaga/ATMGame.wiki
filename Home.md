@@ -7,7 +7,7 @@ ATMGame 是由原 ATM 班中原4人，加上3个新党徒，组成的邪恶魔�
 - 高玩
 - zxz
 - rcx
-- Ribbit
+- [Ribbit](https://github.com/FrogEdi)
 - 黎波
 - [onp](https://github.com/thisisonp)
 - lrc
