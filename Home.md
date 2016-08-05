@@ -5,14 +5,14 @@ Welcome to the ATM wiki!
 ## 简介
 ATMGame 是由原 ATM 班中原4人，加上3个新党徒，组成的邪恶魔人组织。其成员有：
 - 高玩
-- ZXZ
-- RCX
+- zxz
+- rcx
 - Ribbit
 - 黎波
-- ONP
-- LRC
+- onp
+- lrc
 
-排名要分先后，按宿舍及床号排。
+排名要分先后，按宿舍及床号。
 
 ## 口头禅
 组织的常用口头禅有：
